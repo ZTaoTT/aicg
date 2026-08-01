@@ -1,0 +1,7 @@
+﻿# 核心量化库
+gm
+
+# 数据处理
+tablib
+pandas
+numpy
